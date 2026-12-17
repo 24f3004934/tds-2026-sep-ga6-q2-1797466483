@@ -1,0 +1,4 @@
+Automated instructions:
+1. Access the interactive chart URL during an open window.
+2. Extract revenue data mapped by date code to whole-dollar integers.
+3. Publish `report.json` with the required format.
